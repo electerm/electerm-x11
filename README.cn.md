@@ -1,6 +1,6 @@
 # electerm-x11
 
-[English](./README.md) | **简体中文**
+[English](./README.md) | **简体中文** · [Electerm 文档](https://docs.electerm.org)
 
 electerm-x11 是用 JavaScript 实现的 X11 显示服务器，在浏览器中显示 X11 应用窗口。你可以独立运行它，也可以将同一个查看器嵌入 SSH 客户端。服务端支持 Node.js 16.0.0 及以上版本。X11 引擎打包在一个独立的 HTML 文件中，由查看器加载并运行。
 
